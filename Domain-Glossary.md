@@ -5,7 +5,7 @@ This document contains the glossary of terms which will create the *Ubiquitous L
 This section offers advice on how to arrange and fomat this document
 
 + Keep the terms in this glossary in alphabetical order
-+ Use links to link terms where appropriate
++ Use internal document links to link terms where appropriate for easier navigation
 
 ---
 
@@ -31,10 +31,10 @@ A SKU or Stock Keeping Unit is smallest varience available of a Product. For clo
 A Store is the term used for a *[Location](#Location)* where *[Product](#Product)* is sold.
 
 ## Universal Product Code
-A UPC is the Universal Product Code which identifies a product uniquely and is often the number used on the barcode for point of sale. The UPC is 12 digits long and numeric only.
+A UPC is the Universal Product Code which identifies a product uniquely and is often the number used on the barcode for point of sale. The UPC is 12 digits long and numeric only. 
 
 ## Universal Manufacture Product Code
-A Universal Manufacture Product Code is the code which identifies the difference between a SKU manafactured by "Company A" and the same SKU manufactured by "Company B".
+A Universal Manufacture Product Code is the code which identifies the difference between a *[SKU](#SKU)* manafactured by "Company A" and the same SKU manufactured by "Company B". 
 
 ## Vender
 A Vender is a term used to describe the supplier of a *[Product](#Product)* 
