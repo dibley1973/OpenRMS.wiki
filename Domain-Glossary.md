@@ -2,8 +2,11 @@
 This document contains the glossary of terms which will create the *Ubiquitous Language* which will be used while developing the product.
 
 ## Document Advice
+This section offers advice on how to arrange and fomat this document
+
 + Keep the terms in this glossary in alphabetical order
 + Use links to link terms where appropriate
+
 ---
 
 ## Hub
