@@ -13,7 +13,7 @@ This section offers advice on how to arrange and format this document
 A Hub is the term used for a *[Location](#location)* where *[Product](#product)* is transferred from one transport method to another.
 
 ## Location
-A location is a space (both physical and virtual) where an item of stock can be held and located by
+A location is a space (both physical and virtual) that can be used to locate a business entity
 
 ## POS
 POS is the term used for Point of Sale. 
