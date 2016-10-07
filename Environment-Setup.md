@@ -16,9 +16,7 @@ This will take some time the first time you run the command. It will create the 
 The virtual servers created are:
 * openrms-db (PostgreSql database server)
 
-Whenever you need to bring the environment back up (e.g. following a restart), navigate to the local repository directory and type:
-
-`vagrant up`
+Whenever you need to bring the environment back up (e.g. following a restart), re-run the `vagrant up` command.
 
 Should a change ever be made to the server configuration, it may be necessary to run the following command in order to force vagrant to re-provision the box:
 
