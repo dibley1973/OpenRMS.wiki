@@ -14,7 +14,7 @@ Once installed, bring up a terminal window and navigate to your local repository
 
 `vagrant up`
 
-_This will take some time the first time you run the command._ 
+_This will take a while the first time you run the command._ 
 
 It will create the virtual servers in VirtualBox, install their operating systems and provision them with the required software and configuration. Whenever you need to bring the environment back up (e.g. following a restart), re-run the `vagrant up` command.
 
