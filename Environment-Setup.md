@@ -21,3 +21,7 @@ Whenever you need to bring the environment back up (e.g. following a restart), r
 Should a change ever be made to the server configuration, it may be necessary to run the following command in order to force vagrant to re-provision the box:
 
 `vagrant up --provision`
+
+Should you want to destroy the environment created by OpenRMS, run the following command:
+
+`vagrant destroy`
