@@ -3,7 +3,7 @@ This page describes the steps required to setup the environment that OpenRMS can
 The OpenRMS environment consists of the following servers:
 * openrms-db (PostgreSql database server)
 
-The environment creation has been automated, making it easy to bring up a consistent envionment at home or on a cloud provider for production use. Before you can bring up the environment, you need to install 2 tools - Vagrant and VirtualBox, so download:
+The environment creation has been automated, making it easy to bring up a consistent environment at home on your laptop, at work on your network, or on a cloud provider. Before you can bring up the environment, you need to install 2 tools - Vagrant and VirtualBox, so download:
 
 https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6.msi
 http://download.virtualbox.org/virtualbox/5.1.6/VirtualBox-5.1.6-110634-Win.exe
