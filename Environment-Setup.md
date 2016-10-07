@@ -5,7 +5,7 @@ The environment creation has been automated using Vagrant to create the virtual 
 https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6.msi
 http://download.virtualbox.org/virtualbox/5.1.6/VirtualBox-5.1.6-110634-Win.exe
 
-_Note links for Windows only! Download an version for your OS if different._
+_Note links for Windows only! Download a version for the OS you're using if not Windows._
 
 Once installed, bring up a terminal window and navigate to your local repository directory, and type the following command: 
 
