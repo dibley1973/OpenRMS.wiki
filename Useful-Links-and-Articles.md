@@ -2,14 +2,14 @@
 This page contains a number of links to useful articles that help serve as background reading to many of the concepts and design patterns implemented in the solution.
 
 ## .NET Core
-*What you should now about .Net Core*
-by Damir Dobric
+*What you should now about .Net Core*  
+by Damir Dobric  
 http://developers.de/blogs/damir_dobric/archive/2016/07/26/what-should-you-know-about-net-core.aspx
 
 
 ## Entities
-*Entity Base Class*
-by Vladimir Khorikov
+*Entity Base Class*  
+by Vladimir Khorikov  
 http://enterprisecraftsmanship.com/2014/11/08/domain-object-base-class/
 
 
