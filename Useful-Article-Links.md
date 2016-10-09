@@ -6,6 +6,11 @@ This page contains a number of links to useful articles that help serve as backg
 by Damir Dobric  
 http://developers.de/blogs/damir_dobric/archive/2016/07/26/what-should-you-know-about-net-core.aspx
 
+## Patterns
+
+*Types of CQRS*  
+by Vladimir Khorikov  
+http://enterprisecraftsmanship.com/2015/04/20/types-of-cqrs/
 
 ## Entities
 *Entity Base Class*  
