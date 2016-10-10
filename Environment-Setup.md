@@ -10,7 +10,11 @@ http://download.virtualbox.org/virtualbox/5.1.6/VirtualBox-5.1.6-110634-Win.exe
 
 _Note links for Windows only! Download a version for the OS you're using if not Windows._
 
-Once installed, bring up a terminal window and navigate to your local repository directory, and type the following command: 
+Once installed, bring up a terminal window and navigate to your local repository directory, and install the vagrant host manager by typing the following command:
+
+`vagrant plugin install vagrant-hostmanager`
+
+Once installed, in the same window, type the following command: 
 
 `vagrant up`
 
