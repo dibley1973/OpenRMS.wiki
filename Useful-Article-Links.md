@@ -18,3 +18,7 @@ by Vladimir Khorikov
 http://enterprisecraftsmanship.com/2014/11/08/domain-object-base-class/
 
 
+## GitHub Branching
+*A successful Git branching model*
+by [Vincent Dreissen](http://nvie.com/about/)
+http://nvie.com/posts/a-successful-git-branching-model/
