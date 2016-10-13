@@ -17,6 +17,8 @@ http://enterprisecraftsmanship.com/2015/04/20/types-of-cqrs/
 by Vladimir Khorikov  
 http://enterprisecraftsmanship.com/2014/11/08/domain-object-base-class/
 
+*Deleting Entities*
+http://udidahan.com/2009/09/01/dont-delete-just-dont/
 
 ## GitHub Branching
 *A successful Git branching model*
