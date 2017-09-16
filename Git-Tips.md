@@ -19,7 +19,7 @@ Then click **Commit Staged** button to commit your changes locally.
 In **Team Explorer** go to **Home** > **Sync**, and look for entries in **Outgoing Commits**. Before pushing, you must first retrieve any changes from the server and fix merge issues. To do this:
 1. Perform a **Fetch** to see what changes are on the server in **Incoming Commits**
 1. Perform a **Pull** the changes in **Incoming Commits**
-1. Make any **fixes **you need, build, run tests, etc.
+1. Make any **fixes** you need, **build**, **run tests**, etc.
 1. **Re-stage** your changes (if any occurred)
 1. **Re-commit** locally
 1. Then return to **Step 1** and repeat until no **incoming commits are found**.
