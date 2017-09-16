@@ -4,13 +4,25 @@ This page covers some tips for anyone new to using the GIT tools in visual studi
 ## Cheat Sheet
 
 ### Staging / Un-staging changes ready for committing
-After making changes to code which you now want to commit, in **Team Explorer** go to **Home **> **Changes**.
+After making changes to code which you now want to commit, in **Team Explorer** go to **Home** > **Changes**.
 * To add files to your commit commit, right click the files and select **Stage**. 
 * To remove files to your commit commit, right click the files and select **Unstage**. 
 
 ### Committing changes locally
-Once the correct files are staged, you can commit them locally. In **Team Explorer** go to **Home **> **Changes**, add a commit comment and dont forget to link the comment with the issue using the # notation. For example:
+Once the correct files are staged, you can commit them locally. In **Team Explorer** go to **Home** > **Changes**, add a commit comment and dont forget to link the comment with the issue using the # notation. For example:
 ```
 Renamed `Entity` directory to `BaseClasses` and changed child file namespaces. #37
 ```
 Then click **Commit Staged** button to commit your changes locally.
+
+### Seeing your local commits
+n **Team Explorer** go to **Home** > **Sync**, and look for entries in **Outgoing Commits**. Before pushing, you must first retrieve any changes from the server and fix merge issues. To do this:
+1 Perform a **Fetch** to see what changes are on the server in **Incoming Commits**
+2 Perform a **Pull** the changes in **Incoming Commits**
+3 Make any fixes you need, build, run tests, etc.
+4 Re-stage your changes (if any occurred)
+5 Re commit locally
+6 Then return to _step 1_ and repeat until no **incoming commits are found**.
+7 Quickly push your commits to the server.
+
+This process ensures that any merges that happen happen on YOUR MACHINE and you take the responsibility to fix merge issues before committing changes to the server. If there are a lot of team members making regular pushes than you may need to go round the _Fetch-Pull-Fix-Stage-Fetch_ loop a few times until no incoming commits are encountered.
