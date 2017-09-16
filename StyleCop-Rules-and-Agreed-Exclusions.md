@@ -17,6 +17,7 @@ Assembly.Info:
 ### Rules Excluded:
 ```
     <Rule Id="SA1101" Action="None" /> <!-- Prefix local calls with this -->
+    <Rule Id="SA1300" Action="None" /> <!-- Field must not begin with an underscore -->
     <Rule Id="SA1501" Action="None" /> <!-- Statement must not be on a single line -->
     <Rule Id="SA1503" Action="None" /> <!-- Braces must not be omitted -->
 ```
