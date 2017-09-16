@@ -16,13 +16,13 @@ Renamed `Entity` directory to `BaseClasses` and changed child file namespaces. #
 Then click **Commit Staged** button to commit your changes locally.
 
 ### Seeing your local commits
-n **Team Explorer** go to **Home** > **Sync**, and look for entries in **Outgoing Commits**. Before pushing, you must first retrieve any changes from the server and fix merge issues. To do this:
-1 Perform a **Fetch** to see what changes are on the server in **Incoming Commits**
-2 Perform a **Pull** the changes in **Incoming Commits**
-3 Make any fixes you need, build, run tests, etc.
-4 Re-stage your changes (if any occurred)
-5 Re commit locally
-6 Then return to _step 1_ and repeat until no **incoming commits are found**.
-7 Quickly push your commits to the server.
+In **Team Explorer** go to **Home** > **Sync**, and look for entries in **Outgoing Commits**. Before pushing, you must first retrieve any changes from the server and fix merge issues. To do this:
+1. Perform a **Fetch** to see what changes are on the server in **Incoming Commits**
+1. Perform a **Pull** the changes in **Incoming Commits**
+1. Make any **fixes **you need, build, run tests, etc.
+1. **Re-stage** your changes (if any occurred)
+1. **Re-commit** locally
+1. Then return to **Step 1** and repeat until no **incoming commits are found**.
+1. Quickly **Push** your commits to the server.
 
-This process ensures that any merges that happen happen on YOUR MACHINE and you take the responsibility to fix merge issues before committing changes to the server. If there are a lot of team members making regular pushes than you may need to go round the _Fetch-Pull-Fix-Stage-Fetch_ loop a few times until no incoming commits are encountered.
+This process ensures that any merges that happen happen on **YOUR MACHINE** and you take the responsibility to fix merge issues before committing changes to the server. If there are a lot of team members making regular pushes than you may need to go round the **Fetch-Pull-Fix-Stage-Fetch** loop a few times until no incoming commits are encountered.
