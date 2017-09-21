@@ -21,3 +21,19 @@ Assembly.Info:
     <Rule Id="SA1501" Action="None" /> <!-- Statement must not be on a single line -->
     <Rule Id="SA1503" Action="None" /> <!-- Braces must not be omitted -->
 ```
+
+## Adding Style Cop to a project
+To add Style cop to a project, first select *Unload Project* from the project's context menu in _Solution Explorer_. then select *Edit Project.csproj* file from the project's context menu in _Solution Explorer_. Add the following entries.
+```
+  <PropertyGroup>
+    <CodeAnalysisRuleSet>$(SolutionDir)\_stylecop\StyleCopeRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="$(SolutionDir)\_stylecop\stylecop.json" Link="stylecop.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="StyleCop.Analyzers" Version="1.0.2" />
+  </ItemGroup>
+```
