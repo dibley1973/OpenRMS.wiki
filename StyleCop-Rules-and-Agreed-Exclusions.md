@@ -23,7 +23,7 @@ Assembly.Info:
 ```
 
 ## Adding Style Cop to a project
-To add Style cop to a project, first select *Unload Project* from the project's context menu in _Solution Explorer_. then select *Edit Project.csproj* file from the project's context menu in _Solution Explorer_. Add the following entries.
+To add Style cop to a project, first select *Unload Project* from the project's context menu in _Solution Explorer_. Then select *Edit Project.csproj* file from the project's context menu in _Solution Explorer_. Add the following entries.
 ```
   <PropertyGroup>
     <CodeAnalysisRuleSet>$(SolutionDir)\_stylecop\StyleCopeRules.ruleset</CodeAnalysisRuleSet>
@@ -37,3 +37,4 @@ To add Style cop to a project, first select *Unload Project* from the project's 
     <PackageReference Include="StyleCop.Analyzers" Version="1.0.2" />
   </ItemGroup>
 ```
+ Then select *Reload Project* file from the project's context menu in _Solution Explorer_.
