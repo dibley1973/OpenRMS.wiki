@@ -40,3 +40,9 @@ To add Style cop to a project, first select *Unload Project* from the project's 
  Then select *Reload Project* file from the project's context menu in _Solution Explorer_.
 
 You can also perform part of this process through `Manage Packages for Solution` Nuget Package Manager tool for Visual Studio and select `StyleCop.Analyzers` by _Sam Herwell et.al._ When using Nuget please update all projects within the solution currently using `StyleCop.Analyzers`to the same most recent stable version.
+
+## Helper Tools
+There are many tools and extensions available for Visual Studio which can help apply StyleCop compatible styling and formatting. Some of these are listed below:
+
+* Code Formatter
+* Code Maid
